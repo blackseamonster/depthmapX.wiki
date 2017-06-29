@@ -1,3 +1,5 @@
+- Import links from file
+- Fixed crash on zoom-out issue
 - command line app (depthmapXcli)
 - restructured the code base to have more libraries that can be tested and reused
 - added catch as unit test framework
