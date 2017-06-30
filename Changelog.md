@@ -1,3 +1,5 @@
+Release 0.55 beta
+- Fixed some internal memory/runtime issues
 - Import links from file
 - Fixed crash on zoom-out issue
 - command line app (depthmapXcli)
