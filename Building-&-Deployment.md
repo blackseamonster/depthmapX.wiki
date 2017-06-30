@@ -19,6 +19,7 @@ The build phase will create an app-bundle file (depthmapX.app) in the GuiApp dir
 `macdeployqt depthmapX.app`
 
 This should bring all the required libraries into the app-bundle.
+
 Note: If you have multiple QT versions installed make sure macdeployqt uses the same version as the one used for building the app-bundle (i.e. by adding it to the PATH of the current terminal session)
 
 More details can be found on the QT [OSX deployment page](http://doc.qt.io/qt-5/osx-deployment.html)
